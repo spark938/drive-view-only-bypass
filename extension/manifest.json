@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Google Drive PDF Extractor",
+  "version": "1.0",
+  "description": "Extracts and formats protected Google Drive PDFs for printing.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Extract PDF"
+  }
+}
