@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PDF Extractor</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      width: 260px;
+      padding: 16px;
+      margin: 0;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 16px;
+      margin-bottom: 16px;
+      color: #111827;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+    .setting {
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    label {
+      font-size: 13px;
+      font-weight: 600;
+    }
+    select {
+      padding: 8px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 13px;
+      background-color: white;
+      outline: none;
+    }
+    select:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.2s;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    .status {
+      font-size: 12px;
+      color: #059669;
+      margin-top: 12px;
+      text-align: center;
+      font-weight: 500;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h2>Print Settings</h2>
+  
+  <div class="setting">
+    <label for="rotate">Rotate Images 90°?</label>
+    <select id="rotate">
+      <option value="false">No (Keep Normal)</option>
+      <option value="true">Yes (Rotate Sideways)</option>
+    </select>
+  </div>
+
+  <div class="setting">
+    <label for="orientation">Page Orientation</label>
+    <select id="orientation">
+      <option value="auto">Auto-Detect</option>
+      <option value="portrait">Portrait</option>
+      <option value="landscape">Landscape</option>
+    </select>
+  </div>
+
+  <button id="extractBtn">Extract & Print</button>
+  <div id="status" class="status">Extracting... Please wait!</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
